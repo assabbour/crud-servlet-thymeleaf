@@ -1,0 +1,5 @@
+/home/jassabbour/eclipse-w_orkspace/crud-servlet-thymeleaf/src/main/java/com/example/product/dao/DatabaseUtil.java
+/home/jassabbour/eclipse-w_orkspace/crud-servlet-thymeleaf/src/main/java/com/example/product/dao/ProductDao.java
+/home/jassabbour/eclipse-w_orkspace/crud-servlet-thymeleaf/src/main/java/com/example/product/model/Product.java
+/home/jassabbour/eclipse-w_orkspace/crud-servlet-thymeleaf/src/main/java/com/example/product/web/ProductServlet.java
+/home/jassabbour/eclipse-w_orkspace/crud-servlet-thymeleaf/src/main/java/com/example/product/web/ThymeleafConfig.java

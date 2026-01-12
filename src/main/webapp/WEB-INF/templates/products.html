@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Products</title>
+</head>
+<body>
+<h1>Products</h1>
+
+<a th:href="@{/products(action='new')}">New product</a>
+
+<table border="1">
+    <tr>
+        <th>Id</th><th>Name</th><th>Price</th><th>Actions</th>
+    </tr>
+    <tr th:each="p : ${products}">
+        <td th:text="${p.id}">1</td>
+        <td th:text="${p.name}">Sample</td>
+        <td th:text="${p.price}">0.0</td>
+        <td>
+            <a th:href="@{/products(action='edit', id=${p.id})}">Edit</a>
+            <a th:href="@{/products(action='delete', id=${p.id})}">Delete</a>
+        </td>
+    </tr>
+</table>
+
+
+
+
+
+</body>
+</html>
